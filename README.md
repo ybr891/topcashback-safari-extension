@@ -1,0 +1,1 @@
+# topcashback-safari-extension
